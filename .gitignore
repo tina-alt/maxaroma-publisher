@@ -1,0 +1,16 @@
+# Secrets — never commit these
+google_credentials.json
+accounts/
+skool_session.json
+
+# Runtime output
+tmp/
+logs/
+debug_*.png
+category_dump.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
